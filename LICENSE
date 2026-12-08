@@ -1,0 +1,41 @@
+The Foedus Primum — Dual License
+
+Copyright (c) 2026 The Foedus Primum Project Contributors
+
+This repository is dual-licensed by content type so that both the treaty
+text/documentation and the verification software can be freely studied,
+cited, audited, adapted, and forked with clear attribution.
+
+1. Treaty Text, Annexes, Companion Briefs, Audits, and Documentation
+   License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+   Full text: LICENSE-CC-BY-4.0
+   URL: https://creativecommons.org/licenses/by/4.0/
+
+   Applies to:
+   - The_Foedus_Primum_v6.0.0.md
+   - Earlier_Versions/
+   - docs/
+   - Audit/
+   - README.md
+
+   Unless otherwise stated in a specific file, all prose, treaty drafts,
+   annexes, model legislation templates, changelogs, field guides, briefs,
+   and audit reports in this repository are licensed under CC BY 4.0.
+
+2. Verification Scripts and Formal Test/Fuzzing Suites
+   License: MIT License
+   Full text: LICENSE-MIT
+
+   Applies to:
+   - scripts/
+   - tests/
+
+   All Python verification scripts, lock checkers, cross-reference checkers,
+   simulations, and fuzzing suites in this repository are licensed under
+   the MIT License.
+
+No Legal Advice
+   This repository is an open reference architecture published for public
+   critique, formal testing, and forking. Nothing in this repository
+   constitutes legal advice or creates a binding international or domestic
+   obligation.
