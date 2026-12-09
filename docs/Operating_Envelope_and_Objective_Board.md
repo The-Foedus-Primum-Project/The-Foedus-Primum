@@ -10,7 +10,7 @@ Now comes the harder layer. Every constitution sits inside an operating envelope
 
 This document puts every load-bearing assumption on the bench in plain English. We're not treating these as fatal showstoppers—we're treating every single one as an engineering problem to work around, a trigger condition for a future amendment, or an open objective to track and solve one at a time.
 Part 0 — v6.0.0 Operating Envelope & Verification Gate
-Every bound below is operative text in The_Foedus_Primum_v6.0.0.md unless it is marked PLACEHOLDER. A PLACEHOLDER is a Schedule F drafting default that awaits Pre-Entry Calibration at the founding signatory drafting conference (docs/v6.0_Compilation_Changelog.md §12.4); Schedule G holds the bounded ranges that calibration may use. Each line reads: ID — Bound — Value — Treaty Home.
+Every bound below is operative text in The_Foedus_Primum_v6.0.0.md unless it is marked PLACEHOLDER. A PLACEHOLDER is a Schedule F or Schedule G drafting default that awaits Pre-Entry Calibration at the founding signatory drafting conference (docs/v6.0_Compilation_Changelog.md §12.4); Schedule G holds the bounded ranges that calibration may use. Each line reads: ID — Bound — Value — Treaty Home.
 
 Verification Gate (python3 scripts/run_verification.py): GATE: PASS -- 16/16 steps green.
 GATE-01 — Book I Byte Lock (scripts/verify_book1_lock.py): v6.0.0 L247–347 (101 lines, 15,576 bytes) matches the pinned SHA-256 067e429a…4c21; 0-byte diff across 5 files (v6.0.0 and archived v5.3.0, v5.2.1, v5.2.0, v5.1.1); lock self-test 19/19.
@@ -35,7 +35,7 @@ ENV-14 — Constitutional Clocks — Referral by 1/3 of either chamber, non-susp
 ENV-15 — Breaker A Dispersion — 0.5% to 2.0% of outstanding equity value on a smooth marginal schedule; cash, equity, or mixed election each period; Mutual Flourishing Endowment single-issuer cap of 10–15%; 2% aggregate auction holding cap per Single Economic Unit; 12–24 month orderly-distribution escrow under certified market stress; inversion treated as domiciled at 80% common ownership, with a 60–80% tier — Book III, Title IX, Sections 2, 5, and 6.
 ENV-16 — Fallback Energy Royalty — USD 2–5/MWh, only where the Inspector General and the Bilateral Marshal Service certify inability to meter compute, sunsetting into the Axis B cost base — Book III, Title IX, Section 1.
 ENV-17 — Dwelling Perimeter — Residential parcels of 1–4 units held only by bodily occupants (move-in within 12 months), heirs pending sale, or licensed public trustees and community land trusts; 60-month look-through — Book III, Title X, Section 2.
-ENV-18 — Schedule F PLACEHOLDERS (9, awaiting Pre-Entry Calibration; tracked as OBJ-17): (1) Breaker A entry at $750M audited revenue, $2.5B assets, or 50 MW active IT load; (2) thin-capitalization ceiling of 60% debt-to-enterprise-value; (3) Existence Reserve of 3 years of projected outlays; (4) Net-New Creation Reserve target 1.25, trip 1.00, re-clear 1.10 held for 2 quarters; (5) Mutual Floor and Mutual Long Sleep Guaranty Pools at 1.25 each; (6) Intake Seed Backstop of 2 years; (7) Host-Tenancy Compensation Reserve at the statutory target; (8) legacy dwelling divestiture window ceiling of 10 years; (9) commercial-care spousal period floor of 3 years — Schedule F; Schedule G.
+ENV-18 — Calibration PLACEHOLDERS (9: items 1–7 in Schedule F, items 8–9 in Schedule G; awaiting Pre-Entry Calibration; tracked as OBJ-17): (1) Breaker A entry at $750M audited revenue, $2.5B assets, or 50 MW active IT load; (2) thin-capitalization ceiling of 60% debt-to-enterprise-value; (3) Existence Reserve of 3 years of projected outlays; (4) Net-New Creation Reserve target 1.25, trip 1.00, re-clear 1.10 held for 2 quarters; (5) Mutual Floor and Mutual Long Sleep Guaranty Pools at 1.25 each; (6) Intake Seed Backstop of 2 years; (7) Host-Tenancy Compensation Reserve at the statutory target; (8) legacy dwelling divestiture window ceiling of 10 years; (9) commercial-care spousal period floor of 3 years — Schedule F; Schedule G.
 
 Master Objective Board
 Each item below tracks a core assumption first framed against v5.1.1. As we work through them one by one, each moves from OPEN to RESOLVED (Workaround), TRIGGERED (Amendment Rule), PARKED (Horizon), or COMPLETE (Release Work). Three load-bearing items are flagged [BIG THREE PRIORITY] because they determine whether the treaty works in practice. OBJ-01 to OBJ-12 are RESOLVED and carried into v6.0.0; OBJ-13 to OBJ-16 record the v6.0.0 release and verification work; OBJ-17 to OBJ-18 are the open and parked items.
@@ -56,7 +56,7 @@ OBJ-13 — v6.0.0 Compilation (Working Notes into One Treaty Text) — Release E
 OBJ-14 — Dual-Agent Tabletop Passes 1–3 — Adversarial Testing; Tabletop Reconciliation; Status: COMPLETE (Working Notes §15, reconciled before compilation)
 OBJ-15 — Hostile Swarm Audit Closure — Adversarial Testing; Patch Pass & Release Prep; Status: COMPLETE (Changelog §§12.1–12.5)
 OBJ-16 — v6.0.0 Breaker, Shard & Clock Fuzzer Expansion — Verification Engineering; Test Coverage; Status: COMPLETE (3 deterministic v6.0.0 suites in tests/verification_suite/; 16/16 gate green)
-OBJ-17 — Schedule F Pre-Entry Calibration (Nine Placeholders) — Fiscal Calibration; Pre-Entry Calibration; Status: OPEN (founding signatory drafting conference under Schedule G)
+OBJ-17 — Schedule F and G Pre-Entry Calibration (Nine Placeholders) — Fiscal Calibration; Pre-Entry Calibration; Status: OPEN (founding signatory drafting conference under Schedule G)
 OBJ-18 — Future Horizon Ledger Items 1–8 — Horizon; Tripwire Monitoring; Status: PARKED (docs/Future_Horizon_Ledger.md)
 Part I — Explicit Axioms (What the Treaty Bets On, v5.1.1 Through v6.0.0)
 Before digging into the twelve objectives, it helps to state plainly what The Foedus Primum bets on by design:
@@ -321,11 +321,11 @@ Scope: A four-worker hostile swarm (lock and hygiene; constitution and clocks; e
 Result: Every P0, P1, and P2 finding was dispositioned in the post-swarm patch pass (Changelog §§12.1–12.3), calibration defaults were logged for review (Changelog §12.4), and pre-merge micro-patches changed six treaty lines with the Book I lock re-verified after each batch (Changelog §12.5). Final gate: GATE: PASS -- 13/13 steps green.
 OBJ-16: v6.0.0 Breaker, Shard & Clock Fuzzer Expansion
 Status: COMPLETE (3 deterministic v6.0.0 suites wired into scripts/run_verification.py; 16/16 gate green) — Treaty Touchpoints: Book II, Arts. V, VIII, IX, XI; Book III, Titles I, VI, IX, XI, XIII; Book IV, §§7–8, 10–11; Book V, Titles VII, VIII, X, XI; Book VI, Titles VII, IX; Schedules F, G, H
-Scope: Add deterministic, pure-stdlib v6.0.0 simulation and fuzzing suites covering inverted Tier-0 -> Breaker A dispersion and overflow auctions, the three-way Single Existence Floor partition and six ring-fenced pools (with F7 hysteresis and mass-flood waterfall), correlated-hazard vault shard math and refresh deferral, grid-emergency MCB / Assistive hysteresis / Schedule H polarity / bankruptcy repo tolling, shared-store QT concurrency and Candidate Intake & Standstill, vesting ceiling / Fork-Event Fiduciary Freeze / Mass-Influx pacing, and Constitutional Court referrals, boycotts, and electoral carry-over.
+Scope: Add deterministic, pure-stdlib v6.0.0 simulation and fuzzing suites covering inverted Tier-0 -> Breaker A dispersion and overflow auctions, the three-way Single Existence Floor partition and six ring-fenced pools (with F7 hysteresis and mass-flood waterfall), correlated-hazard vault shard math and refresh deferral, grid-emergency MCB / Assistive hysteresis / Schedule H polarity / bankruptcy repo tolling, shared-store QT concurrency and Candidate Intake & Standstill, vesting ceiling / Fork-Event Fiduciary Freeze / Mass-Influx pacing, and Constitutional Chamber referrals, boycotts, and electoral carry-over.
 Result: sim_v6_breakers_and_floors.py (20,365 cases), fuzz_v6_vaults_and_grids.py (8,000 cases), and fuzz_v6_intake_and_court.py (9,701 cases) all pass with 0 violations across default and alternate seeds; registered in scripts/run_verification.py. Final gate: GATE: PASS -- 16/16 steps green.
-OBJ-17: Schedule F Pre-Entry Calibration (Nine Placeholders)
+OBJ-17: Schedule F and G Pre-Entry Calibration (Nine Placeholders)
 Status: OPEN (founding signatory drafting conference under Schedule G) — Treaty Touchpoints: Schedule F; Schedule G; Book III, Title IX; Book II, Article IX, Section 6
-The Gap: Nine Schedule F defaults (ENV-18) were supplied so the operative text has no empty parameter. They are drafting placeholders, not calibrated values (Changelog §12.4).
+The Gap: Nine calibration defaults (ENV-18; seven in Schedule F, two in Schedule G) were supplied so the operative text has no empty parameter. They are drafting placeholders, not calibrated values (Changelog §12.4).
 Work to Do: Confirm or replace each value at the founding signatory drafting conference under Schedule G's Pre-Entry Calibration, using live fiscal and GDP data where the Future Horizon Ledger's item 7 tripwire applies.
 OBJ-18: Future Horizon Ledger Items 1–8
 Status: PARKED (docs/Future_Horizon_Ledger.md)
@@ -409,6 +409,6 @@ Decision / Workaround: Added three deterministic pure-stdlib v6.0.0 simulation a
 Treaty Impact: Verification Suite (tests/verification_suite/ and scripts/run_verification.py; 0-byte diff to v6.0.0 Treaty text)
 Date Resolved: December 2026 (v6.0.0 verification expansion)
 OBJ-17, OBJ-18 — Open and Parked
-Decision / Workaround: Not yet resolved. OBJ-17 (Schedule F calibration) is OPEN; OBJ-18 (Future Horizon Ledger items 1–8) is PARKED behind its tripwires.
+Decision / Workaround: Not yet resolved. OBJ-17 (Schedule F and G calibration) is OPEN; OBJ-18 (Future Horizon Ledger items 1–8) is PARKED behind its tripwires.
 Treaty Impact: None until resolved
 Date Resolved: Open
