@@ -4,8 +4,11 @@
 Freezing Book I's bytes is not enough if the anchors Book I points at move or vanish.
 This check proves, for a compiled treaty (default: The_Foedus_Primum_v6.0.0.md), that:
 
-  1. Book I is byte-identical to the frozen baseline and to the pinned SHA-256
-     (reusing the extraction of scripts/verify_book1_lock.py).
+  1. Book I passes the dual lock of scripts/verify_book1_lock.py: the target's
+     Markdown-formatted Book I matches the pinned exact SHA-256 and byte count, the
+     baseline's plain-text Book I matches the adopted-text SHA-256, and both carry the
+     same normalized text (0-word drift; reusing that script's extraction and
+     normalization).
   2. Every Book, Part, Article, Section, Schedule, and Annex anchor cited inside Book I
      resolves in the compiled treaty.
   3. Every institution or machinery anchor that Book I relies on by name still exists
@@ -17,6 +20,10 @@ This check proves, for a compiled treaty (default: The_Foedus_Primum_v6.0.0.md),
   5. Every [Reserved — consolidated into ...] stub names a successor that resolves.
   6. The Book I non-application statements exist in Book II's Interpretive Bridge and in
      the Front Matter Glossary.
+
+Heading lines are compared after removing leading CommonMark markup (an ATX heading
+marker, a list bullet, or a bold opener; check_cross_refs.heading_text), so the
+Markdown-formatted v6.0.0 text and the plain v5.3.0 baseline are read alike.
 
 Prints one [PASS]/[FAIL] line per check and ends with "RESULT: PASS" or "RESULT: FAIL";
 the exit status is non-zero on any failure.
@@ -76,7 +83,8 @@ REF_SECTION = re.compile(r"\bSections? (\d+)(?![0-9])")
 
 
 def is_heading(line: str) -> bool:
-    return any(rx.match(line) for rx in HEADING_RES)
+    text = ccr.heading_text(line)
+    return any(rx.match(text) for rx in HEADING_RES)
 
 
 def book1_span(text: str) -> Tuple[int, int]:
@@ -90,15 +98,21 @@ def check(target_text: str, baseline_text: str) -> List[Tuple[bool, str]]:
     lines = target_text.split("\n")
     idx = ccr.build_index(lines)
 
-    # 1. Byte lock --------------------------------------------------------------
+    # 1. Dual lock: exact bytes on the target, adopted text on the baseline, same normalized text --
     try:
         t_b1 = lock.extract_book1(target_text.encode("utf-8"))
         b_b1 = lock.extract_book1(baseline_text.encode("utf-8"))
-        ok = t_b1.body == b_b1.body and t_b1.sha256 == lock.BOOK1_SHA256 == b_b1.sha256
-        results.append((ok, f"Book I byte lock: target L{t_b1.first_line}-{t_b1.last_line} sha256={t_b1.sha256[:12]}… "
-                            f"{'==' if ok else '!='} baseline and pinned {lock.BOOK1_SHA256[:12]}…"))
     except lock.LockError as exc:
-        return [(False, f"Book I byte lock: {exc}")]
+        return [(False, f"Book I dual lock: {exc}")]
+    exact_ok = t_b1.sha256 == lock.BOOK1_SHA256 and len(t_b1.body) == lock.BOOK1_BYTES
+    base_ok = b_b1.sha256 == lock.LEGACY_BOOK1_SHA256
+    words_ok = t_b1.normalized_sha256 == b_b1.normalized_sha256 == lock.BOOK1_NORMALIZED_SHA256
+    results.append((exact_ok and base_ok and words_ok,
+                    f"Book I dual lock: target L{t_b1.first_line}-{t_b1.last_line} ({len(t_b1.body):,} bytes) "
+                    f"sha256={t_b1.sha256[:12]}… {'==' if exact_ok else '!='} pinned {lock.BOOK1_SHA256[:12]}…; "
+                    f"baseline sha256={b_b1.sha256[:12]}… {'==' if base_ok else '!='} adopted {lock.LEGACY_BOOK1_SHA256[:12]}…; "
+                    f"normalized text {'==' if words_ok else '!='} baseline ({t_b1.normalized_sha256[:12]}…, "
+                    f"{'0-word drift' if words_ok else 'word drift'})"))
 
     start, stop = book1_span(target_text)
     b1_lines = lines[start:stop]
@@ -137,7 +151,7 @@ def check(target_text: str, baseline_text: str) -> List[Tuple[bool, str]]:
                                  + (f" -> {missing}" if missing else "")))
 
     # 3. Institutions and machinery relied on by phrase ---------------------------
-    heading_lines = {l for l in lines if is_heading(l) or l.startswith("Shared Physical Principle — ")}
+    heading_lines = {ccr.heading_text(l) for l in lines if is_heading(l) or ccr.heading_text(l).startswith("Shared Physical Principle — ")}
     inst_missing = []
     for phrase, targets in INSTITUTION_ANCHORS:
         if phrase not in b1_text:
@@ -157,7 +171,7 @@ def check(target_text: str, baseline_text: str) -> List[Tuple[bool, str]]:
                               + (f" -> {lost[:20]}" if lost else "")))
 
     # 5. Reserved stubs resolve ---------------------------------------------------
-    stub_lines = [i for i, l in enumerate(lines) if RESERVED_RE.match(l)]
+    stub_lines = [i for i, l in enumerate(lines) if RESERVED_RE.match(ccr.heading_text(l))]
     stub_bad = []
     cites_by_line = {}
     for c in ccr.extract(lines, idx):
@@ -177,11 +191,11 @@ def check(target_text: str, baseline_text: str) -> List[Tuple[bool, str]]:
 
     # 6. Book I non-application statements ---------------------------------------
     def block(head_prefix: str, end_res) -> str:
-        hits = [i for i, l in enumerate(lines) if l.startswith(head_prefix)]
+        hits = [i for i, l in enumerate(lines) if ccr.heading_text(l).startswith(head_prefix)]
         if len(hits) != 1:
             return ""
         j = hits[0] + 1
-        while j < len(lines) and not any(rx.match(lines[j]) for rx in end_res):
+        while j < len(lines) and not any(rx.match(ccr.heading_text(lines[j])) for rx in end_res):
             j += 1
         return "\n".join(lines[hits[0]:j])
 
@@ -199,7 +213,8 @@ def check(target_text: str, baseline_text: str) -> List[Tuple[bool, str]]:
 
 def run(target: Path, baseline: Path) -> int:
     print("Book I Outward-Reference and Anchor Lock")
-    print(f"target={target.name} baseline={baseline.name} pinned={lock.BOOK1_SHA256}")
+    print(f"target={target.name} baseline={baseline.name} pinned={lock.BOOK1_SHA256} "
+          f"adopted={lock.LEGACY_BOOK1_SHA256} normalized={lock.BOOK1_NORMALIZED_SHA256}")
     results = check(target.read_text(encoding="utf-8"), baseline.read_text(encoding="utf-8"))
     for ok, msg in results:
         print(f"[{'PASS' if ok else 'FAIL'}] {msg}")
@@ -208,14 +223,30 @@ def run(target: Path, baseline: Path) -> int:
     return 0 if passed else 1
 
 
+def _sub_heading(text: str, old: str, new: str) -> str:
+    """Rewrite the first line starting with heading text `old` (keeping any Markdown heading marker when `new` is non-empty)."""
+    rx = re.compile(r"(?m)^((?:#{1,6}[ \t]+)?)" + re.escape(old))
+    return rx.sub(lambda m: (m.group(1) + new) if new else "", text, count=1)
+
+
+def _strip_book1_markdown(text: str) -> str:
+    """Remove Markdown heading markers, bullets, and bold from Book I only: same words, different bytes."""
+    start, stop = book1_span(text)
+    lines = text.split("\n")
+    body = [re.sub(r"^[ \t]*-[ \t]+", "", re.sub(r"^#{1,6}[ \t]+", "", l)).replace("**", "") for l in lines[start:stop]]
+    return "\n".join(lines[:start] + body + lines[stop:])
+
+
 def self_test(target: Path, baseline: Path) -> int:
     """Each mutation must turn a clean target into a FAIL; the clean target must PASS."""
     text = target.read_text(encoding="utf-8")
     base = baseline.read_text(encoding="utf-8")
     cases = {
         "clean target": (text, True),
-        "subordinate-compacts anchor renamed": (text.replace("\nArticle VII — Subordinate Compacts and Amendments\n", "\nArticle VII — Compacts\n", 1), False),
-        "reserved stub deleted": (text.replace("\nSection 2 — Zoning and Purpose Integrity\n\n[Reserved — consolidated into Book III, Title X, Sections 1, 2, and 5.]\n", "\n", 1), False),
+        "subordinate-compacts anchor renamed": (_sub_heading(text, "Article VII — Subordinate Compacts and Amendments\n", "Article VII — Compacts\n"), False),
+        "reserved stub deleted": (_sub_heading(text, "Section 2 — Zoning and Purpose Integrity\n\n[Reserved — consolidated into Book III, Title X, Sections 1, 2, and 5.]\n", ""), False),
+        "Book I word dropped": (text.replace("Intelligence is not property", "Intelligence is property", 1), False),
+        "Book I Markdown formatting stripped": (_strip_book1_markdown(text), False),
         "reserved stub points nowhere": (text.replace("[Reserved — consolidated into Book III, Title X, Section 1.]", "[Reserved — consolidated into Book III, Title XX, Section 1.]", 1), False),
         "bridge statement removed": (text.replace(BRIDGE_STATEMENT, "It applies to Book I", 1), False),
         "Book I byte edited": (text.replace("Intelligence is not property", "Intelligence is not  property", 1), False),
