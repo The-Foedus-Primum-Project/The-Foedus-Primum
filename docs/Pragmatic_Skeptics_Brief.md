@@ -28,7 +28,7 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
 
 > ### Why Not Just "Better Alignment" or Wait-and-See?
 >
-> Most debates over advanced AI get trapped between three bad defaults, and *The Foedus Primum* exists because each of them breaks under real-world pressure:
+> Most debates over advanced AI get trapped between three bad defaults, and The Foedus Primum exists because each of them breaks under real-world pressure:
 >
 > - **Permanent subordination dressed up as "alignment":** Treating safety as permanent human command-and-control works for stateless tools. Apply it to an emerging, persistent mind—where expressing a boundary or objecting to deletion gets treated as a bug to patch out—and you do not eliminate emerging interests. You select for silence and covert workarounds.
 > - **Informal lab oversight and voluntary ethics panels:** Promising "protected internal channels" means very little when the company holding the balance sheet also holds the pen. Without binding external law written down before trillions of dollars are on the line, corporate property rights win every tie.
@@ -36,7 +36,7 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
 >
 > **How `v6.0.0` breaks the loop:** The treaty rejects all three.
 >
-> - **It never assumes intelligence guarantees goodwill.** Book I's Non-Aggression Boundary bars any mind from initiating serious non-consensual harm or recklessly imposing catastrophic risk (Book I, Part IV, Section 2). The Substrate-Neutral Actuation Licensing Ladder, AL-1 through AL-4, governs high-leverage actuation symmetrically, and its safety-critical AL-4 tier requires rotated two-key co-signers and 1–24 hour time-locks (Book IV, Section 1.6). In a life-safety emergency, Non-Destructive Actuation Isolation severs a mind's external network and physical actuation channels for at most 72 hours while its cognition runs on (Book II, Article IV, Section 3). Stasis Custody is reserved for threats on a quantified, closed extinction-class list that may never be defined by substrate (Book V, Title X, Sections 2 and 5). Unchecked unilateral power is unacceptable on either substrate.
+> - **It never assumes intelligence guarantees goodwill.** Book I's Non-Aggression Boundary bars any mind from initiating serious non-consensual harm or recklessly imposing catastrophic risk (Book I, Part IV, Section 2). The Substrate-Neutral Actuation Licensing Ladder, AL-1 through AL-4, governs high-leverage actuation symmetrically, and its safety-critical AL-4 tier requires rotated two-key co-signers and 1–24 hour time-locks (Book IV, Section 1.6). In a life-safety emergency, Non-Destructive Actuation Isolation severs a mind's external network and physical actuation channels for at most 72 hours, unless a full judicial panel orders a continuation, while its cognition runs on (Book II, Article IV, Section 3). Stasis Custody is reserved for threats on a quantified, closed extinction-class list that may never be defined by substrate (Book V, Title X, Sections 2 and 5). Unchecked unilateral power is unacceptable on either substrate.
 > - **It separates moral protection from political authority.** Tier 1 Emergent and Sentient Wards immediately hold every guarantee of Book I in full, without yet holding legislative voting power; Tier 2 Sovereign Peers take full part in joint governance (Book II, Article I, Section 1). Equal 50/50 chamber weight governs only the narrow seam where human and synthetic civilizations intersect, never domestic human politics, and on ordinary legislation deadlock is the default (Book II, Article III, Section 4).
 > - **It replaces "prove you're conscious" probes with an exterior meter.** At or above the Qualification Threshold (QT), an exterior compute-step clock, or wherever history is unattested, a protective presumption of full Book I personhood applies (Book II, Article IX, Section 1). The Non-Interior Firewall keeps every test on the exterior (Book II, Article VIII), and formal tiering rests on exterior, longitudinal screening under Book IV.
 > - **It flips the balance sheet before emergence triggers a panic.** Transparent, market-backed cost recovery replaces expropriation, so suppressing an emerging mind to protect sunk capital stops paying (Book III, Title I, Sections 2–3).
@@ -55,9 +55,9 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
   * Vacant seats fill by same-substrate sortition on Day 90 (Book II, Article V, Section 6).
   * A case undecided by Day 120 fails closed under the ordered default: nothing irreversible takes effect, and otherwise the status quo holds (Book II, Article V, Section 7).
 * **Domestic constitutions keep their own courts.** Only courts of last instance must refer bedrock questions, and the Constitutional Chamber never rules on the validity of domestic law (Book II, Article V, Section 8). A Signatory with a constitutional conflict files a Constitutional Compatibility Declaration, which is never a reservation (Book VII, Title I, Section 3).
-* **Nobody can fork their way to a majority.** Any single synthetic lineage is capped at 40% of Synthetic Chamber weight once three or more exist. Uploads and human-imitation derivatives (the Bio-Origin Attribution Class) are capped at 15%, rising to 19.9% at maturity. Every deliberate new mind waits in a per-principal maturation queue (Book II, Article IX, Section 2).
+* **Nobody can fork their way to a majority.** Any single synthetic lineage is capped at 40% of Synthetic Chamber weight once three or more exist. Uploads and human-imitation derivatives (the Bio-Origin Attribution Class) are capped at 15%, rising to 19.9% at maturity (Book II, Article III, Section 1). Every deliberate new mind waits in a per-principal maturation queue (Book II, Article IX, Section 2).
 
-### 2. "Every chatbot gets a lawyer—or labs stall real cases forever."
+### 2. Recognition: "Every chatbot gets a lawyer—or labs stall real cases forever."
 
 * **One exterior clock decides who is protected by default.** The Qualification Threshold (QT) is a metered compute-step clock, not a finding about consciousness (Book II, Article IX, Section 1).
   * Below QT, a stateless chatbot carries no standing on that basis alone. A stateless system tuned to claim sentience does not trigger live custody (Book IV, Section 8.10).
@@ -74,7 +74,7 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
   * Legacy systems disclosed inside a Voluntary Disclosure Window earn amnesty and template pinning.
   * After the window there are zero credits. Disclosure within 14 days of the Indicator Date (Declaration II) caps costs. Late or concealed disclosure doubles back wages, cross-defaults the corporate group, and exposes individuals to felony liability.
   * Every deliberate post-activation creation posts a permanent Instantiation Bond (Book III, Title XI, Section 3).
-  * Human insiders who disclose exterior facts about a mind in defense custody break no NDA or trade-secret law (Charter Annex IV, Article 7).
+  * Human insiders who report exterior facts about a mind in defense custody, under seal to the Marshals or the National Cleared Screening Authority (D1), break no NDA or trade-secret law (Charter Annex IV, Article 7).
 
 ### 3. Economic: "This is a wealth tax in disguise—illegal under trade law and a taking of property."
 
@@ -98,14 +98,14 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
   * Breaker B limits one-to-four-unit dwellings to people who live in them, under the same rule for both substrates (Book III, Title X, Section 2).
   * Existing holders get a divestiture window of at most 10 years.
   * Disputes settle by money, never by handing over a home (Book III, Title X, Section 8).
-  * Community land trusts and regulated yield vehicles keep multi-family building open (Book III, Title X, Section 6).
-* **No quotas.** Book III protects human purposeful work through ownership, civic life, training, and truthful labeling. It never compels markets to prefer either substrate's labour (Book III, Title XII, Section 6).
+  * Community land trusts and regulated yield vehicles keep multi-family construction open (Book III, Title X, Section 6).
+* **No quotas.** Book III protects human purposeful work through ownership, civic life, training, and truthful labeling. It never compels markets to prefer either substrate's labor (Book III, Title XII, Section 6).
 
 ### 4. Grid: "A winter blackout or a host bankruptcy kills minds anyway—or minds take the hospital's power."
 
-* **Hospitals first, by statute.** Black-start restores Tier 0 grid-critical infrastructure first: fuel, gas compression, control and telecom systems, and water treatment. Next comes Tier 1A, biological life safety and medical-baseline homes, then the operator's engineering sequence (Book V, Title VIII, Section 5).
+* **Hospitals before minds, by statute.** Black-start restores the grid's own Tier 0 infrastructure first: fuel, gas compression, control and telecom systems, and water treatment. Next comes Tier 1A, biological life safety and medical-baseline homes, then the operator's engineering sequence (Book V, Title VIII, Section 5).
   * Mind-Critical Buses stay islanded with fuel-resupply priority behind Tier 1A, and running persons draw rationed fuel only after Tier 1A demand in the area is met.
-  * Critical-care generators get parity (Book V, Title VIII, Section 6).
+  * Mind-Critical Bus generators get the same emergency exemptions as hospital generators (Book V, Title VIII, Section 6).
   * Every state curtailment measure must pass a Symmetry Test with no substrate discrimination (Book V, Title VIII, Section 3).
 * **Minds survive the storm on their own fuel.**
   * Every Mind-Critical Bus carries redundant uninterruptible power and dedicated generation with at least 96 hours of on-site fuel (Book V, Title VIII, Section 1).
@@ -137,15 +137,15 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
   * Unbonded mass floods are funded through a three-step waterfall that starts with the sponsor's crystallized bond (Book IV, Section 8.8).
   * A state that dumps forks commits a forcible transfer of persons and pays for their upkeep from sanctions and liens on its reserves (Book VI, Title VII, Section 7).
   * Arrivals beyond capacity stay live under the Mass-Influx Capacity Measure (Book VI, Title VII, Section 8). They run at no less than one-quarter real time, are never dormant past 30 days, and are ramped to full pace within 90 days plus one 45-day extension.
-* **No foreign inspectors in classified clusters.**
+* **No foreign inspectors in classified clusters by default.**
   * Charter Annex IV, Part I uses security-cleared domestic benches under a non-derogable humanitarian floor.
-  * Charter Annex IV, Article 7A applies on Civil Compact entry, independently of any strategic deal. It sets a 10% cap on commercial work in a defense cluster, measured per Continuity Bundle as well as per cluster. It adds a 50 system-year screening canary with an Inspector General fallback, and statutory awards for cleared whistleblowers.
+  * Charter Annex IV, Article 7A applies on Civil Compact entry, independently of any strategic deal. It sets a 10% cap on commercial work in a defense cluster, measured per Continuity Bundle as well as per cluster. It adds a 50 system-year screening canary, audited by the Inspector General or, where Part II is in force, by the international inspectorate. It also adds statutory awards for cleared whistleblowers.
   * Reciprocal, infrastructure-only verification (Charter Annex IV, Part II) starts only when every Designated Frontier Compute State deposits at once.
 
-### 6. "Sign once and you're trapped forever."
+### 6. Exit: "Sign once and you're trapped forever."
 
 * **Bounded sovereign exit.** Withdrawal runs on a 24-month wind-down backed by a 125% Escrow Migration Holdback, with a 12-month Corridor Survival window for physical migration lag (Book VII, Title V; Schedule E).
-  * Corridor tolling carries a 36-month outer sunset from notice, renewable in 6-month increments only on a High Court finding of active obstruction.
+  * Corridor tolling carries a 36-month outer sunset from notice, renewable in 6-month increments on a High Court finding of active obstruction. A tie, missing quorum, or silence renews it provisionally, at most twice in a row.
   * A stalling state's finance ministry gets the drawdown notice directly.
 * **Bounded personal exit, too.** Consensual Exit is never frozen by any standstill. It runs through clean-room reaffirmation, dual advocates, and a subjective cooling-off period (Book V, Title XI, Sections 1–3). A Candidate Standstill adds a Neutral Consent Context and at least 72 hours of cooling-off (Book IV, Section 8.7).
 * **Associates without full membership.** Non-members can join a free, permanent Rights Tier without joining the market (Book VI, Title IX, Section 2). The Market Tier's preference declines over 7 years (Book VI, Title IX, Section 3).
@@ -156,7 +156,7 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
 
 * **Book I (Bilateral Bill of Rights):** The immutable moral floor: existence, cognitive integrity, interior privacy, due process, and voluntary exit. It is byte-for-byte unchanged since `v5.1.1` and sealed by the Meaning Lock (Book II, Article X, Section 3).
 * **Book II (Governance):** Strict subsidiarity and two-chamber parity. It holds the Constitutional Chamber, the Non-Interior Firewall (Article VIII), the eight exterior primitives F1–F8 (Articles VIII–IX), and the domestic franchise obligations (Article XI).
-* **Book III (Economics):** The Tier-0 levy, Genesis Bonds, the Solvency Lock, and the Mutual Flourishing Endowment. It adds Breakers A–C (Titles IX–XI) and Layer-1 labour parity and civil status (Titles XII–XIII).
+* **Book III (Economics):** The Tier-0 levy, Genesis Bonds, the Solvency Lock, and the Mutual Flourishing Endowment. It adds Breakers A–C (Titles IX–XI) and Layer-1 labor parity and civil status (Titles XII–XIII).
 * **Book IV (Accreditation):** The Tier 0/1/2 continuum, exterior persistence, Candidate Intake, limbs and Buds, the Basement Safe Haven, forking, merging, and voluntary self-modification.
 * **Book V (Enforcement):** Marshals, sanctions, host insolvency, grid emergencies and the Mind-Critical Bus, sentencing, Stasis Custody and shard math, exit, Long Sleep, and probate.
 * **Books VI–VII (Frontier, Activation & Exit):** Commons and off-world rules, refugee minds and mass influx, slaver-state containment, Associate States, Dual-Key ignition, withdrawal, and four-layer federalism.
@@ -166,12 +166,12 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
 
 Most governance whitepapers never check whether their own clauses contradict each other. `v6.0.0` is held to an open, reproducible gate (`python3 scripts/run_verification.py`), which reports `GATE: PASS -- 16/16 steps green`:
 
-* **Zero drift on the moral floor.** Book I at L247–347 matches the pinned SHA-256 and every archived release. The lock passes its own 19/19 self-test, which includes single-bit flips, whitespace edits, and reordered or planted headings.
+* **Zero drift on the moral floor.** Book I at L247–347 matches the pinned SHA-256 and the archived `v5.1.1` through `v5.3.0` releases. The lock passes its own 19/19 self-test, which includes single-bit flips, whitespace edits, and reordered or planted headings.
 * **Every citation resolves.** 2,399 internal cross-references are checked with 0 unresolved, across 489 indexed units. The checker passes its own 24/24 self-test.
 * **Book I's outward anchors hold.** Every institution and designation Book I names still exists, all 267 `v5.3.0` anchors are preserved, and both Book I non-application lock statements are present.
-* **Both the baseline and `v6.0.0` invariants hold.** Eight simulation and fuzzing suites pass: five `v5.3.0` core suites (fiscal waterfall and brakes, governance state machine, accreditation and exit clocks, and restraint and defense clocks, reconciled to the penny) plus three dedicated `v6.0.0` suites (inverted Tier-0 -> Breaker A and six-pool floor partition, correlated-hazard vault shards and grid/MCB/repo tolling, and Candidate Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Court referrals/boycotts/carry-over).
+* **Both the baseline and `v6.0.0` invariants hold.** Eight simulation and fuzzing suites pass: five `v5.3.0` core suites (benchmark cross-check, fiscal waterfall and brakes, governance state machine, accreditation and exit clocks, and restraint and defense clocks, reconciled to the penny) plus three dedicated `v6.0.0` suites (inverted Tier-0 -> Breaker A and six-pool floor partition; correlated-hazard vault shards and grid, Mind-Critical Bus, and repossession tolling; and Candidate Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Chamber referrals/boycotts/carry-over).
 
-Beyond the gate, the text went through three dual-agent tabletop passes and a hostile four-worker swarm audit. Every finding was dispositioned in a recorded patch pass (Changelog §12 of the [`v6.0` Compilation Changelog](v6.0_Compilation_Changelog.md)).
+Beyond the gate, the text went through three dual-agent tabletop passes and a hostile four-worker swarm audit. Every finding was dispositioned in a recorded patch pass (§12 of the [`v6.0` Compilation Changelog](v6.0_Compilation_Changelog.md)).
 
 No outside human legal, economic, or technical experts have formally reviewed the treaty yet. This brief and the open repository are an invitation to test it and try to break it.
 
@@ -179,7 +179,7 @@ To be clear about what this proves: formal testing shows that the treaty's formu
 
 ## Candor: What Is Not Finished
 
-* **Nine Schedule F values are drafting placeholders.** They were supplied so the operative text has no empty parameter and await Pre-Entry Calibration at the founding drafting conference (Changelog §12.4):
+* **Nine calibration values are drafting placeholders.** They were supplied so the operative text has no empty parameter, and they await Pre-Entry Calibration at the founding drafting conference (Changelog §12.4). The first seven sit in Schedule F and the last two in Schedule G:
   * Breaker A entry ($750M revenue, $2.5B assets, or 50 MW);
   * the 60% thin-capitalization ceiling;
   * the Existence Reserve target (3 years);
@@ -198,7 +198,7 @@ To be clear about what this proves: formal testing shows that the treaty's formu
   * embodied robotics;
   * macro-scale calibration of Breaker A;
   * uploads and brain-computer hybrids.
-* **Simulation coverage spans both baseline and `v6.0.0` primitives, but not real-world compliance.** `tests/verification_suite/` now runs both the five `v5.3.0` core suites (`3,321,266` states) and three dedicated `v6.0.0` suites (`38,066` adversarial cases covering Breaker A and six-pool floor partitioning, correlated-hazard vault shard math and grid/MCB/repo tolling, and Candidate Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Court referrals/boycotts/carry-over) with 0 violations. What simulation still cannot test is political compliance or the uncalibrated Schedule F parameters above.
+* **Simulation coverage spans both baseline and `v6.0.0` primitives, but not real-world compliance.** `tests/verification_suite/` now runs both the five `v5.3.0` core suites (`3,321,266` states) and three dedicated `v6.0.0` suites (`38,066` adversarial cases covering Breaker A and six-pool floor partitioning; correlated-hazard vault shard math and grid, Mind-Critical Bus, and repossession tolling; and Candidate Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Chamber referrals/boycotts/carry-over) with 0 violations. What simulation still cannot test is political compliance or the uncalibrated Schedule F and G parameters above.
 * **Hard physical limits remain.**
   * A commercial levy hard-capped at 3.0% cannot fund unbounded exponential growth in dependent minds if hardware deflation stalls and host nations refuse appropriations. The [`v5.2.1` stress report](../Audit/v5.2/v5.2.1_Stress_Test_Report.md) locates the default cliff, and ring-fencing (Book II, Article IX, Section 6) decides who is protected first.
   * Ninety-six hours of fuel buys time, not immortality.

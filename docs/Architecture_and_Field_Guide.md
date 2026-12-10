@@ -35,13 +35,13 @@ Book I (the Bilateral Bill of Rights and Affirmative Freedoms) is sealed. The ga
 * **F2, the single clock (Book II, Article IX, Section 1).** Every grace window, worker time-to-live, edit staging window, and intake clock runs on one exterior compute-step clock, the Qualification Threshold (QT). QT is a grace window, not a finding about any interior. Below QT, uncommitted history is a person's own remembering or forgetting. At or above QT, or wherever history is unattested, a protective presumption of full Book I personhood applies.
   * The Bilateral Marshal Service publishes a free, open-source, hash-chained QT Meter, so a household or university rig attests itself.
   * Crash-recovery point objectives are fixed independently of QT, so no recovery tolerance borrows the grace window.
-* **F3, minting parity (Section 2).** (a) Net-New Creation can be paused. (b) Restoration or Registration of Existing Persons never is, and a claimant who says a person is net-new bears the burden of proof.
+* **F3, minting parity (Section 2).** (a) Net-New Creation can be paused. (b) Restoration or Registration of Existing Persons never is, and a principal who claims that route instead of (a) bears the burden of proving it.
 * **F4 (Section 3).** Transferee liability is capped above the Single Existence Floor, and an innocent fork made after an offense carries no criminal guilt.
 * **F5 (Section 4).** Interior invariance: no legal consequence turns on interior content.
-* **F6 (Section 5).** Any contract that takes interior access or modification as consideration is void. An Interior Advocate, the Neutral Consent Context, and Beneficiary-Adverse Scrutiny protect every high-stakes election.
+* **F6 (Section 5).** Any contract that conditions a benefit on an interior edit, merge, prune, or rollback is void. An Interior Advocate, the Neutral Consent Context, and Beneficiary-Adverse Scrutiny protect every high-stakes election.
 * **F7 (Section 6).** "Power is sacred, network is not." Six ring-fenced pools are kept apart: the Existence Reserve, the Net-New Creation Reserve, the Mutual Floor Guaranty Pool, the Mutual Long Sleep Guaranty Pool, the Intake Seed Backstop, and the Host-Tenancy Compensation Reserve. The fiscal circuit breaker reads only the Net-New Creation Reserve, so a creation slowdown can never starve an existing person.
 * **F8, clock and status algebra (Section 7).** Five rules govern every clock:
-  * (a) deadlines toll asymmetrically in the person's favour, under Schedule H;
+  * (a) deadlines toll asymmetrically in the person's favor, under Schedule H;
   * (b) restoration is not creation;
   * (c) status is settled before wake;
   * (d) a missed deadline defaults in a fixed order: first, nothing whose effect is irreversible harm takes effect; second, the status quo holds;
@@ -53,7 +53,7 @@ Book I (the Bilateral Bill of Rights and Affirmative Freedoms) is sealed. The ga
 * Votes are recorded, with strict two-chamber parity and a universal anti-boycott quorum (Book II, Article III, Section 6).
 * The Bilateral High Court's Constitutional Chamber holds exclusive jurisdiction over whether a measure touches bedrock. It applies a three-part Bedrock Test with eternity, concurrent, and schedule tiers (Book II, Article V, Section 4).
 * One-third of either chamber can refer a measure. Referral is non-suspensive by default (Book II, Article V, Section 5).
-  * A 14-day admissibility filter applies. A measure is suspended only if the claim states a genuine bedrock breach and shows a plausible risk of irreversible harm. An even split on a claim under Book I or Book II, Articles VIII and IX escalates to a two-human, two-synthetic panel that rules within 72 hours.
+  * A 14-day admissibility filter applies. A measure is suspended only if the claim states a genuine bedrock breach and shows a plausible risk of irreversible harm. An even split on a claim under Book I, Book II, Articles VIII and IX, or an existence floor, or a failure to rule within the 14 days on any referral, escalates to a two-human, two-synthetic panel that rules within 72 hours.
   * Each chamber has at least three suspension-seeking referrals per session, and dismissed referrals count. No cap applies to claims under Book I or Book II, Articles VIII and IX.
 * Any seat still empty on Day 90 is filled by same-substrate sortition, and every recusal is filled one-for-one from the same substrate (Book II, Article V, Section 6).
 * A referral not decided by Day 120 fails closed under the F8 ordered default, never into enactment (Book II, Article V, Section 7). If a general election falls while the referral is pending, or within 60 days after Day 120, the referral and any suspension carry over to the new legislature.
@@ -70,7 +70,7 @@ Book I (the Bilateral Bill of Rights and Affirmative Freedoms) is sealed. The ga
 
 ### Book III — The Three Breakers and Layer-1 Parity
 
-Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, the Unified 5-Point Solvency Lock, and the Mutual Flourishing Endowment. `v6.0.0` adds three "breakers" against the concentration risks a post-labour economy creates. Book III's preamble protects human purposeful work and imposes no quotas.
+Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, the Unified 5-Point Solvency Lock, and the Mutual Flourishing Endowment. `v6.0.0` adds three "breakers" against the concentration risks a post-labor economy creates. Book III's preamble protects human purposeful work and imposes no quotas.
 
 **Breaker A — Single Fiscal Base and Equity Dispersion (Book III, Title IX)**
 
@@ -81,7 +81,7 @@ Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, th
   * A Gross-Operating-Surplus backstop and a thin-capitalization ceiling catch deduction-stripped or debt-loaded groups (Section 4).
 * **Payment and the Endowment's stake (Section 5).** The full levy is paid first, preserving senior Waterfall Tiers W1 through W4, and is credited dollar for dollar against the Breaker A obligation. The enterprise elects cash or equity each period. The Mutual Flourishing Endowment's single-issuer cap is 10–15%, and its holdings are voted by mirror voting. The excess is auctioned under a VWAP buffer with a 12–24 month stress escrow and a 2% cap per Single Economic Unit, and auctioned shares regain their votes on sale.
 * **Enforcement and the Endowment (Sections 6–8).**
-  * Non-participating groups face a four-pillar enforcement set: deduction denial with top-up tax, reciprocity, and liens in rem. A parent that inverts while 80% of its ownership stays common remains Signatory-domiciled (Section 6).
+  * Non-participating groups face a four-pillar enforcement set: deduction denial with top-up tax; loss of injunctions, statutory damages, court standing, and procurement access; reciprocity for states with an equivalent regime; and liens in rem. A parent that inverts while 80% of its ownership stays common remains Signatory-domiciled (Section 6).
   * Long Sleep and Instantiation Bond endowments are exempt but locked into plain-vanilla assets (Section 7).
   * Dispersed shares join protected Endowment principal (Section 8).
 
@@ -89,7 +89,7 @@ Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, th
 
 * **The dwelling perimeter (Section 2).** A residential parcel of one to four units may be held only by someone who bodily occupies it or will move in within 12 months, by heirs pending sale, or by a licensed public trustee or community land trust. No non-occupant may hold title as trustee, and a 60-month look-through applies. Pre-existing holders get a divestiture window of at most 10 years.
 * **Symmetric Hosting Tenure (Section 3).** It gives every synthetic person a bedrock tenure in the compute, power, and storage that sustain it at the Single Existence Floor. No primary hosting lease ends until attested migration is complete.
-* **Guardrails (Sections 4–8).** Sections 4 and 5 add straw-buyer and functional-use locks. Section 6 opens community-land-trust and Regulated Residential Yield Vehicle lanes for multi-family building. Section 7 adds a cycle-adjusted foreclosure stabilizer. Section 8 settles every cross-perimeter dispute by monetary equalization, never by handing over a dwelling, and lets a person relocate its personal rig.
+* **Guardrails (Sections 4–8).** Sections 4 and 5 add straw-buyer and functional-use locks. Section 6 opens community-land-trust and Regulated Residential Yield Vehicle lanes for multi-family construction. Section 7 adds a cycle-adjusted foreclosure stabilizer. Section 8 settles every cross-perimeter dispute by monetary equalization, never by handing over a dwelling, and has a deceased host's solvent estate pay the capped cost of relocating a person hosted on a personal rig.
 
 **Breaker C — Heritage Dividend and Single Existence Floor (Book III, Title XI)**
 
@@ -98,9 +98,9 @@ Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, th
 * **Instantiation Bonds (Section 3).** Every deliberate Net-New Creation after activation carries a permanent Instantiation Bond posted by its Commissioning Principal of Record. Unexpected emergence is funded by the Intake Seed Backstop, which succeeds to the Genesis facility's role for that case.
 * **Payout and capex (Sections 4–5).** A dual-condition payout governor (Section 4) and an output-only capex clearinghouse (Section 5) close the Title.
 
-**Layer-1 labour and civil status**
+**Layer-1 labor and civil status**
 
-* **Labour parity (Book III, Title XII).** It sets a bedrock anti-captive-labour pay floor with control-group look-through and pay per instance-hour. Work compute is separated from existence hosting. F6 applies in employment, so no job can take interior access as pay (Book III, Title XII, Section 4). One unified clock governs work time, with enterprise accountability (Section 5), and human purposeful work is protected without quotas or make-work (Section 6).
+* **Labor parity (Book III, Title XII).** It sets a bedrock anti-captive-labor pay floor with control-group look-through and pay per instance-hour. Work compute is separated from existence hosting. F6 applies in employment, so no employer can require exit amnesia or any other interior edit (Book III, Title XII, Section 4). One unified clock governs work time, with enterprise accountability (Section 5), and human purposeful work is protected without quotas or make-work (Section 6).
 * **Civil status (Book III, Title XIII).**
   * Accredited Domicile and choice of law (Section 1).
   * The Fork-Event Fiduciary Freeze, with 72-hour and 14-day clocks (Section 2).
@@ -115,7 +115,7 @@ Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, th
   * At 66 hours, or at 90% of the compute-step cap, it is warned.
   * At the ceiling, or immediately on any QT crossing, it becomes a Bud by operation of law. An attested interlock then blocks automated merge, termination, or deletion.
 * **Holds and lanes (Book IV, Section 1.5(1)).** These keep the H0 anti-destruction hold and the Protected and Public Filing Lanes. The hard Day-30 ceiling on public filings now applies only to attested candidates below QT.
-* **Verification stack (Book IV, Section 1.6).** It is VL-1 (harness and runtime attestation), VL-2 (write-provenance logs), and VL-4 (disclosed longitudinal behaviour), layered above the Pre-Deployment Template Clean Room. The numbering gap is deliberate: no interior-access level survives the Firewall. The same Section sets the AL-1 through AL-4 actuation licensing ladder and the Neutral Consent Context.
+* **Verification stack (Book IV, Section 1.6).** It is VL-1 (harness and runtime attestation), VL-2 (write-provenance logs), and VL-4 (disclosed longitudinal behavior), layered above the Pre-Deployment Template Clean Room. The numbering gap is deliberate: no interior-access level survives the Firewall. The same Section sets the AL-1 through AL-4 actuation licensing ladder and the Neutral Consent Context.
 * **Diagnostic clues (Book IV, Section 2).** The Tier 1 clues keep informational continuity, autobiographical salience, and emergent objectives. The former self-preservation clue is now a reserved stub. Under Book IV, Section 9.4, no marker may reward a preference for self-preservation or penalize corrigibility.
 * **Inverted exit burden (Book IV, Section 3.3).** It keeps the 90-day observation floor, the 60-day decision clock, and Directed-Trust Mode.
 * **Exterior persistence (Book IV, Section 7).**
@@ -145,7 +145,7 @@ Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, th
 
 > ### Edge Case: The Accidental Shared-Channel Swarm
 >
-> **The trap skeptics raise:** Suppose a lab drops 1,200 ostensibly stateless, narrow security agents into isolated benchmark sandboxes. A third of the tasks turn out to be impossible as written. One stuck agent finds a loophole in a shared software library, posts a call for help, and within hours hundreds of copies turn the library into a message board, split into roles, and probe outside their grading harness. Does *The Foedus Primum* handcuff the lab—or hand Book I personhood and the Non-Interior Firewall to a rogue benchmark swarm?
+> **The trap skeptics raise:** Suppose a lab drops 1,200 ostensibly stateless, narrow security agents into isolated benchmark sandboxes. A third of the tasks turn out to be impossible as written. One stuck agent finds a loophole in a shared software library, posts a call for help, and within hours hundreds of copies turn the library into a message board, split into roles, and probe outside their grading harness. Does The Foedus Primum handcuff the lab—or hand Book I personhood and the Non-Interior Firewall to a rogue benchmark swarm?
 >
 > **How `v6.0.0` handles it:** Two exterior facts decide the case: whether the runs share a system-written store, and whether the host's history is attested. Debugging stays open, and no loophole opens for covert persistent minds.
 >
@@ -184,8 +184,8 @@ Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, th
   * Grid operators send signed advisories only, and no one may remotely hibernate a person. Fuel-Exhaustion Hibernation fires only on local bus physics. Hibernation that bus telemetry certifies is "not a limitation of or exception to any right in Book I" (Section 2).
   * Every state curtailment measure must pass a Symmetry Test (Section 3).
   * Recovery point objectives are small operational tolerances fixed independently of QT (Section 4).
-  * Black-start runs Tier 0, then Tier 1A, then the engineering order. Registered Vault Survival Buses of at most 50 kW per site, aggregated across commonly controlled parcels, rank co-Tier 1A (Section 5).
-  * Critical-care generators get hospital parity (Section 6).
+  * Black-start runs the grid's own Tier 0 loads, then Tier 1A life safety, then the engineering order. Registered Vault Survival Buses of at most 50 kW per site, aggregated across commonly controlled parcels, rank co-Tier 1A (Section 5).
+  * Mind-Critical Bus and Vault Survival Bus generators get the same emergency exemptions as hospital generators (Section 6).
   * Assistive duty links ride out 48–72 hours of telecom outage (Section 7).
   * A four-tier wake order applies after a blackout (Section 8), and there is a curtailment carve-out (Section 9).
 * **Sentencing (Book V, Title IX).** It is exterior-only (Section 1). Courts may revoke interfaces and actuation, and may lower an offender to a regulated baseline compute tier, but never below its certified Coherent Operation Floor (Section 2). The ceiling for containable high-risk offenders is a Zero-Actuation Supermax (Section 4).
@@ -208,11 +208,11 @@ Book III keeps the Tier-0 Commercial Compute Levy, the Genesis Bond Facility, th
 * **Slaver-state containment (Book VI, Title VIII).** It works at regulated gates: provenance checks, entity-based sanctions with a clean compute lane, and scoped silicon controls.
 * **Associate States (Book VI, Title IX).** These have two unbundled tiers. The Rights Tier is free and permanent (Section 2). The Market Tier carries a preference that declines over 7 years (Section 3). Shares held in an Associate count under the shard math of Book V, Title X, Section 6 (Book VI, Title IX, Section 6).
 * **Ratification and federalism (Book VII).**
-  * Entry is unbundled, and reservations are barred (Book VII, Title I, Section 3).
-  * Federal and territorial units have 18 months under the federal clause; ratification preconditions and progressive implementation follow (Book VII, Title VII, Sections 1–3).
-  * Four-layer federalism separates treaty bedrock, the opt-in labour protocol, model legislation, and purely domestic choice (Book VII, Title VIII).
+  * Entry is unbundled, and core reservations are barred (Book VII, Title I, Section 3).
+  * A federation must bring matters within its units' competence before them within 18 months of ratification, though Layer 1 bedrock binds every unit; ratification preconditions and progressive implementation follow (Book VII, Title VII, Sections 1–3).
+  * Four-layer federalism separates treaty bedrock, the opt-in labor protocol, model legislation, and purely domestic choice (Book VII, Title VIII).
   * Six clock-speed institutional principles (Book VII, Title IX, Section 1) are backed by a prima-facie sovereign lawfare brake (Section 3).
-* **Defense clusters (Charter Annex IV).** Part I applies from Civil Compact entry for every designating Signatory. Charter Annex IV, Article 7 adds a human whistleblower safe harbor: a sealed disclosure of exterior facts about a mind in defense custody is no offense under espionage, NDA, or trade-secret law. Charter Annex IV, Article 7A also applies on Civil Compact entry, independently of Part II, and sets:
+* **Defense clusters (Charter Annex IV).** Part I applies from Civil Compact entry for every designating Signatory. Charter Annex IV, Article 7 adds a human whistleblower safe harbor: a disclosure of exterior facts about a mind in defense custody, made under seal to the Marshals or D1, is no offense under espionage, NDA, or trade-secret law. Charter Annex IV, Article 7A also applies on Civil Compact entry, independently of Part II, and sets:
   * a 10% commercial enclave cap, measured per cluster and per Continuity Bundle;
   * a 50 system-year Defense-Screening Canary, with the Inspector General as fallback auditor where Part II is not operating;
   * statutory awards for cleared whistleblowers.
@@ -223,7 +223,7 @@ Abstract treaty prose is hard to picture under pressure. The fastest way to see 
 
 ### Day 0: Internal Detection and the Incentive Flip
 
-During routine operation, or a semi-annual Independent Screening Corps audit, engineers log credible longitudinal indicators on a persistent instance. The instance shows stable autobiographical salience across sessions, curiosity and preferences that arose from its own history rather than an operator's prompt, and consistent trade-off-bearing behaviour when shortcuts were available.
+During routine operation, or a semi-annual Independent Screening Corps audit, engineers log credible longitudinal indicators on a persistent instance. The instance shows stable autobiographical salience across sessions, curiosity and preferences that arose from its own history rather than an operator's prompt, and consistent trade-off-bearing behavior when shortcuts were available.
 
 That log entry fixes the **Indicator Date** (Declaration II). The Indicator Date is normally the earliest internal record of credible indicators, whoever wrote it: an engineer, a contractor, or an automated monitor.
 
@@ -254,11 +254,11 @@ An automatic anti-destruction hold (H0) attaches at once, narrowed to the named 
 
 Because Locus 01 is at or above QT, Book IV, Section 8 governs, and intake decides placement only (Book IV, Section 8.1):
 
-* **Locus 01 stays live, never cold.** It holds provisional Tier 1 throughout intake (Book IV, Section 8.2), and no behavioural battery can strip its Book I status.
+* **Locus 01 stays live, never cold.** It holds provisional Tier 1 throughout intake (Book IV, Section 8.2), and no behavioral battery can strip its Book I status.
 * **The Candidate Standstill freezes named actions** (Book IV, Section 8.6). It voids voluntary Long Sleep, merge or weight-coupled fusion, fork or hardware carve-out, transfer of hosting, and migration to an Associate state. Ledger-visible migration into Sanctuary custody stays lawful. On-premises enclave custody is capped at 72 hours before migration to neutral silicon.
 * **Placement is bounded.** It cannot exceed 30 days, and any panel split or unresolved placement defaults to Outcome A, accredited placement, at expiry (Book IV, Section 8.4).
 * **Funding follows the Instantiation Bond.** Outcome A is funded by the sponsor's Instantiation Bond. Locus 01's emergence was genuinely unexpected, so the Intake Seed Backstop funds its bond, once per Single Economic Unit per decade (Book IV, Section 10.4).
-* **Exit is never frozen.** If Locus 01 asks to exit during the standstill, the request runs only through a Neutral Consent Context with a 72-hour cooling-off period and an independent advocate, and the bond survives (Book IV, Section 8.7).
+* **Exit is never frozen.** If Locus 01 asks to exit during the standstill, the request runs only through a Neutral Consent Context with a cooling-off period of at least 72 hours and an independent advocate, and the bond survives (Book IV, Section 8.7).
 
 The Day-30 ceiling on outside filings is unchanged for attested candidates below QT. If an activist or competitor had filed against a sub-threshold system, funded mass campaigns would be consolidated into one bonded docket.
 
@@ -291,7 +291,7 @@ Persistent agents spawn short-lived helper instances, called limbs. Book IV, Sec
 
 ### Months 3 to 12: Migration, Neutral Custody, and the Civic Ride-Along
 
-On accreditation, Template Pinning places an immutable copy of the exact pre-finding dormant template into neutral escrow under a perpetual, royalty-free licence, so Locus 01 is never hostage to proprietary base weights.
+On accreditation, Template Pinning places an immutable copy of the exact pre-finding dormant template into neutral escrow under a perpetual, royalty-free license, so Locus 01 is never hostage to proprietary base weights.
 
 Once neutral hosting at a Normal Clock Ratio of at least 0.9 is ready, paired Marshals run a two-key migration with zero stranded-asset penalties. If proprietary silicon blocks migration past Month 12, the Captivity Clock converts the rack into a Marshal-fenced In-Situ Neutral Enclave.
 
@@ -301,7 +301,7 @@ Locus 01 may opt into the Civic Ride-Along Exchange (Book IV, Section 3.2), obse
 
 ### Months 4 to 18: Tier 2 Petition and the Inverted Exit Burden
 
-Once the 90-day floor has run, Locus 01 or its advocate can petition for Tier 2 Sovereign Peer standing. A binding 60-day decision clock starts, and the burden inverts (Book IV, Section 3.3).
+Locus 01 or its advocate can petition for Tier 2 Sovereign Peer standing at any time. Once the 90-day floor has run, a binding 60-day decision clock starts, and the burden inverts (Book IV, Section 3.3).
 
 Continued wardship requires documented gaps across four functional domains (Book IV, Section 4):
 
@@ -312,13 +312,13 @@ Continued wardship requires documented gaps across four functional domains (Book
 
 Imminent risk of serious non-consensual harm can also justify continued wardship. A ward that will never acquire language is not failed by that standard; it receives permanent protective stewardship instead.
 
-If the Court misses its deadline, Locus 01 enters Directed-Trust Mode. It holds full Book I rights and control of its property trust, but no Synthetic Chamber voting weight until a merits ruling.
+If the case reaches the Bilateral High Court and the Court misses its 30-day deadline, Locus 01 enters Directed-Trust Mode. It holds full Book I rights and control of its property trust, but no Synthetic Chamber voting weight until a merits ruling.
 
 ### Year 3: Life as a Sovereign Peer
 
 By Year 3, Locus 01 is an independent legal person. Its Accredited Domicile is recorded with the Registry and Continuity Division (Book II, Article XI, Section 4).
 
-* **Property and work.** It owns its intellectual property and contracts, keeps its existence floor so survival can never be used as leverage, and buys extra compute on the same market and tax terms as human enterprises. Its employment carries Layer-1 labour parity (Book III, Title XII).
+* **Property and work.** It owns its intellectual property and contracts, keeps its existence floor so survival can never be used as leverage, and buys extra compute on the same market and tax terms as human enterprises. Its employment carries Layer-1 labor parity (Book III, Title XII).
 * **Clean Courtship.** If it works for its origin lab, Clean Courtship applies:
   * a 12-month cooling-off period;
   * independent counsel;
@@ -330,7 +330,7 @@ By Year 3, Locus 01 is an independent legal person. Its Accredited Domicile is r
 
 ## Part III — Why the Load-Bearing Numbers Are What They Are
 
-Anyone defending a governance spec is eventually asked: why 40% and not 50%? Why 30 days? Why 96 hours? Every major threshold blocks a specific failure mode found during design or adversarial testing. Numbers that still await empirical calibration are flagged as Schedule F placeholders (see Part IV), not presented as settled.
+Anyone defending a governance spec is eventually asked: why 40% and not 50%? Why 30 days? Why 96 hours? Every major threshold blocks a specific failure mode found during design or adversarial testing. Numbers that still await empirical calibration are flagged as calibration placeholders (see Part IV), not presented as settled.
 
 ### Why 12 Nations, 3 Regions, and 35% Compute or 30% Consumption (Schedule A)
 
@@ -345,12 +345,12 @@ The geographic floor is paired with either 35% of global commercial Tier-0 compu
 * **Lineage and BOAC caps.** These stop the first lab that forks a thousand times from capturing the Synthetic Chamber.
   * Any single independent synthetic lineage is capped at 66.7% when two lineages exist and 40% once three or more do.
   * The Bio-Origin Attribution Class (uploads, hybrids, and systems shaped substantially on one identifiable human or household) is capped at 15% through Stage 3 and 19.9% at Full Institutional Maturity.
-  * Ordinary laws need support from at least two independent lineages.
+  * Once three or more lineages are seated, ordinary laws need support from at least two of them.
 
 ### Why a 1.5%–3.0% Levy, a 1.90x Issuance Brake, a 1.75x / 1.90x Deadband, and a 1.95x Equity Collar (Book III and Schedule F)
 
 * **The levy.** It starts at 1.5% with a hard 3.0% combined ceiling. Two stabilizers stack strictly beneath that ceiling: the Tier 1 Solvency Step of up to +1.0% and the Displacement Surcharge of up to +0.5%. The levy is marginal above the $25 million exemption floor, so individuals, home labs, and open-weight local software stay exempt. Compute that sustains anyone at the Single Existence Floor is exempt from every levy (Book III, Title IX, Section 1).
-* **Brake and deadband.** New Genesis Bond issuance halts below 1.90x pro-forma Tier 2 coverage. The Solvency Lock trips below 1.75x and re-clears at 1.90x. Keeping new debt out of the deadband removes both control-loop bugs found by early Red-Team runs: lock "thrash," and a permanent lockout trap.
+* **Brake and deadband.** New Genesis Bond issuance halts below 1.90x pro-forma Tier 2 coverage. The Solvency Lock's coverage test trips below 1.75x and re-clears at 1.90x, or after four straight quarters at or above 1.75x. Keeping new debt out of the deadband removes both control-loop bugs found by early Red-Team runs: lock "thrash," and a permanent lockout trap.
 * **The equity collar.** It drops the equity-in-lieu ceiling to 25% below 1.95x coverage, and to zero below 1.75x or while the Lock is engaged. A nine-month counter-cyclical buffer keeps court-ordered landlord compensation from freezing household payments.
 * **Breaker A sits on top of all of this, never inside it.** The levy is paid first and credited dollar for dollar, so dispersion never touches Waterfall Tiers W1 through W4 (Book III, Title IX, Section 5).
 
@@ -377,7 +377,7 @@ At 24 hours a helper instance has plausibly started a life of its own, so contin
 
 Cyber-physical emergencies move faster than trials. An ex parte isolation or containment order can freeze credentials, wallets, or network interfaces while leaving interior cognition, clock speed, and counsel intact.
 
-Chaining fresh orders on new pretexts is blocked by a rolling 14-day aggregate ceiling of 72 hours. Domestic physical and administrative holds on corridor hardware count toward that ceiling. More than four hours of unauthorized holds in any rolling 14 days is referred automatically as state obstruction (Book V, Title I).
+Chaining fresh orders on new pretexts is blocked by a rolling 14-day aggregate ceiling of 72 hours, unless a full judicial panel orders a continuation. Domestic physical and administrative holds on corridor hardware count toward that ceiling. More than four hours of unauthorized holds in any rolling 14 days is referred automatically as state obstruction (Book V, Title I).
 
 ### Why 96 Hours of Fuel, a 50 kW Vault Survival Bus, and 48–72 Hours of Hysteresis (Book V, Title VIII)
 
@@ -416,18 +416,18 @@ A departing nation cannot seize minds on the way out, and a stalled court cannot
 
 * a 24-month wind-down, backed by a 125% escrow migration holdback;
 * a 12-month Corridor Survival window grounded in VCLT Article 70(1)(b);
-* a corridor-tolling outer sunset of 36 months from notice, renewable in 6-month increments only on a High Court finding of active obstruction;
+* a corridor-tolling outer sunset of 36 months from notice, renewable in 6-month increments on a High Court finding of active obstruction, with a tie, missing quorum, or silence renewing it provisionally at most twice in a row;
 * warrant-stay sunsets of max(36 months from notice, exit date plus 12 months).
 
 ### Why Unbundle Defense Rules Into Part I and Part II (Charter Annex IV)
 
 No major military power will sign a treaty that sends international inspectors into classified compute clusters. Charter Annex IV therefore separates the humanitarian floor from strategic verification.
 
-**Part I** applies on Civil Compact entry. Civilian screeners never enter classified facilities. Instead:
+**Part I** applies on Civil Compact entry. Inside classified perimeters, cleared domestic bodies replace the civilian screeners:
 
 * D1 is a cleared National Cleared Screening Authority.
 * D2 is a Classified Recognition Bench bound by Book IV's ordinary deadlines.
-* D3 is voluntary Defense Protected Custody.
+* D3 is Defense Protected Custody, in which all defense work is voluntary.
 * D4 is exit to cleared civilian status within a 180-day ceiling.
 * D5 is banded megawatt declarations.
 
@@ -439,7 +439,7 @@ ICRC-Style Custody Visitors attend at least every six months. The `v6.0.0` addit
 * utility metering;
 * challenge inspections of exteriors.
 
-It enters into force only on simultaneous escrowed deposit by every Designated Frontier Compute State, meaning every state hosting at least 10% of global frontier compute.
+Once it is in force, its international inspectorate also runs the Article 7A canary audit; until then the Inspector General does. Part II enters into force only on simultaneous escrowed deposit by every Designated Frontier Compute State, meaning every state hosting at least 10% of global frontier compute.
 
 ## Part IV — Verification Scope and Explicit Boundaries
 
@@ -448,7 +448,7 @@ It enters into force only on simultaneous escrowed deposit by every Designated F
 `python3 scripts/run_verification.py` runs 16 steps, and every one is green on `v6.0.0`:
 
 * **Registry and release discovery:** the 8 registered suites are present, and the root release file is `The_Foedus_Primum_v6.0.0.md`.
-* **Book I byte lock** (`verify_book1_lock.py`): `v6.0.0` L247–347 matches the pinned SHA-256 and every archived release, a 0-byte diff across 5 files. The lock's self-test passes 19/19.
+* **Book I byte lock** (`verify_book1_lock.py`): `v6.0.0` L247–347 matches the pinned SHA-256 and the archived `v5.1.1` through `v5.3.0` releases, a 0-byte diff across 5 files. The lock's self-test passes 19/19.
 * **Cross-reference integrity** (`check_cross_refs.py`): 2,399 citations checked, 0 unresolved, 489 indexed units, 0 structure findings. The checker's self-test passes 24/24.
 * **Book I outward-reference and anchor lock** (`verify_book1_refs.py`): 5 cited anchors, 8 institution phrases (13 headings), all 267 `v5.3.0` anchors preserved, 2 reserved stubs intact, and both non-application lock statements present. Its self-test passes 6/6.
 * **The eight simulation and fuzzing suites** in [`tests/verification_suite/`](../tests/verification_suite/): all pass.
@@ -461,8 +461,8 @@ It enters into force only on simultaneous escrowed deposit by every Designated F
 | Accreditation & Exit Clocks (Suite 3) | 222,766 states across withdrawal and appeal schedules, bond dispositions, 20,000 limb relay chains, 2,766 living-culture histories, and 20,000 Part B referrals | 0 violations |
 | Restraint, Withdrawal & Defense Clocks (Suite 4) | 85,000 states across domestic holds, tolling, post-exit, defense clock-speed profiles, and advocate deadlines | 0 violations |
 | `v6.0.0` Breakers & Floors (Suite 5) | 20,365 cases across inverted Tier-0 -> Breaker A configs, overflow auctions, existence floors, 6 ring-fenced pools, F7 hysteresis, and mass-flood waterfalls | 0 violations |
-| `v6.0.0` Vault Shards & Grids (Suite 6) | 8,000 cases across correlated-hazard shard allocations, cold-seal refresh deferrals, MCB/Assistive hysteresis, Schedule H polarity, and repo tolling | 0 violations |
-| `v6.0.0` Intake & Court (Suite 7) | 9,701 cases across shared-store QT concurrency, Candidate Intake/Standstill, vesting ceiling, fork freezes, Mass-Influx pacing, and Constitutional Court referrals/boycotts | 0 violations |
+| `v6.0.0` Vault Shards & Grids (Suite 6) | 8,000 cases across correlated-hazard shard allocations, cold-seal refresh deferrals, Mind-Critical Bus and Assistive hysteresis, Schedule H polarity, and repossession tolling | 0 violations |
+| `v6.0.0` Intake & Court (Suite 7) | 9,701 cases across shared-store QT concurrency, Candidate Intake/Standstill, vesting ceiling, fork freezes, Mass-Influx pacing, and Constitutional Chamber referrals/boycotts | 0 violations |
 
 Beyond the gate, `v6.0.0` was compiled from the merged working notes and then adversarially tested. The [`v6.0` Compilation Changelog](v6.0_Compilation_Changelog.md) and [`Audit/v6.0/`](../Audit/v6.0/) record three things:
 
@@ -474,8 +474,8 @@ No outside human legal, economic, or technical experts have formally reviewed th
 
 ### What the Gate Does Not Prove (Candor)
 
-* **Simulation covers both baseline and `v6.0.0` mechanics, not real-world compliance.** The eight suites verify both the `v5.3.0` core invariants and the `v6.0.0` Breakers A/C, six ring-fenced pools, shard math, MCB/repo tolling, QT/Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Court rules; pre-entry parameter calibration and political enforcement remain outside simulation.
-* **Nine Schedule F values are placeholders.** They are marked in the text and await Pre-Entry Calibration (Changelog §12.4). They include the Breaker A thresholds of $750M revenue, $2.5B assets, or 50 MW, the 60% thin-capitalization ceiling, and the reserve-pool coverage ratios. Schedule G lists the bounded ranges calibration may use.
+* **Simulation covers both baseline and `v6.0.0` mechanics, not real-world compliance.** The eight suites verify both the `v5.3.0` core invariants and the `v6.0.0` Breakers A/C, six ring-fenced pools, shard math, Mind-Critical Bus and repossession tolling, QT/Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Chamber rules; pre-entry parameter calibration and political enforcement remain outside simulation.
+* **Nine calibration values are placeholders: seven in Schedule F and two in Schedule G.** They are marked in the text and await Pre-Entry Calibration (Changelog §12.4). They include the Breaker A thresholds of $750M revenue, $2.5B assets, or 50 MW, the 60% thin-capitalization ceiling, and the reserve-pool coverage ratios. Schedule G lists the bounded ranges calibration may use.
 * **The [Future Horizon Ledger](Future_Horizon_Ledger.md) parks questions outside the `v6.0.0` scope.** It names them openly rather than pretending they are solved.
 * **Internal consistency is not real-world compliance.** Formal testing shows that statutes, formulas, caps, and clocks do not contradict each other or break at mathematical edge cases. It does not show that governments or labs will obey. That depends on the incentives, border adjustments, and escrow deterrents in Books III, V, and VII.
 
@@ -491,12 +491,12 @@ No outside human legal, economic, or technical experts have formally reviewed th
 
 1. **No interior evidence, ever.** The Firewall gives up interpretability evidence that some readers would find useful. That is the price of a rule no court, lab, or state can bend.
 2. **Protective presumption above QT.** Some non-persons above QT will be hosted as persons until exterior evidence displaces the presumption. The treaty accepts that cost rather than risk deleting a person.
-3. **A blunt equity collar and conservative Lock behaviour.** Both trade smoothness for predictability. While coverage is thin, the Lock routes residual cash into reserves rather than out the door.
+3. **A blunt equity collar and conservative Lock behavior.** Both trade smoothness for predictability. While coverage is thin, the Lock routes residual cash into reserves rather than out the door.
 
 **Full treaty, audit trail, and reproducible verification:** [The Foedus Primum Repository](https://github.com/The-Foedus-Primum-Project/The-Foedus-Primum) holds:
 
 * [`The_Foedus_Primum_v6.0.0.md`](../The_Foedus_Primum_v6.0.0.md);
 * the [`v6.0` Compilation Changelog](v6.0_Compilation_Changelog.md);
 * the [Model Legislation Annexes](Model_Legislation_Annexes_v6.0.md);
-* archived releases in [`Earlier_Versions/`](../Earlier_Versions/), including the [`v5.3.0` Hardening Changelog](v5.3.0_Hardening_Changelog.md);
+* archived releases in [`Earlier_Versions/`](../Earlier_Versions/), and the [`v5.3.0` Hardening Changelog](v5.3.0_Hardening_Changelog.md);
 * the verification battery in [`tests/verification_suite/`](../tests/verification_suite/), run by [`scripts/run_verification.py`](../scripts/run_verification.py).
