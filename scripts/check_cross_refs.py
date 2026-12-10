@@ -3,7 +3,10 @@
 Cross-reference integrity check for The Foedus Primum treaty text.
 
 Builds a structural index of the treaty from its heading lines, then checks that
-every internal citation resolves to a unit that exists:
+every internal citation resolves to a unit that exists. Heading lines are matched
+after removing leading CommonMark markup (an ATX marker such as "#### ", a list
+bullet "- ", or a bold opener "**"), so the formatted v6.0.0 text and the plain
+archived releases index identically:
 
   Books I-VII ............ Titles, Articles, Parts, Sections, Book IV N.M subsections, Book V Rungs
   Charter Annexes I-IV ... Annex I Schedules; Parts, Sections, and Annex IV Articles
@@ -90,6 +93,16 @@ H_DECLARATION = re.compile(rf"^Declaration ({ROMAN}) — ")
 H_RUNG = re.compile(r"^Rung (\d+) — ")
 H_SUBITEM = re.compile(r"^\((\d+)\) \S")
 
+# CommonMark markup that may open a line: an ATX heading marker ("#### Section 1 — ...") or a
+# list bullet ("- " / "  - "), optionally followed by a bold lead-in ("- **Rung 1 — ...:** ...").
+# heading_text() removes it, so a heading is indexed the same with or without Markdown formatting.
+LINE_MARKUP = re.compile(r"^(?:#{1,6}[ \t]+|[ \t]*-[ \t]+)?(?:\*\*)?")
+
+
+def heading_text(line: str) -> str:
+    """The heading text of `line`, without a leading Markdown heading marker, list bullet, or bold opener."""
+    return LINE_MARKUP.sub("", line, count=1)
+
 
 def roman_to_int(s: str) -> int:
     total, prev = 0, 0
@@ -134,7 +147,7 @@ def build_index(lines: List[str]) -> Index:
     l3: Optional[str] = None  # "Section 3", "Article 6"
     sub: Optional[Tuple[str, ...]] = None  # current Book IV N.M subsection, for "(n)" sub-items
     for n, raw in enumerate(lines, 1):
-        line = raw.rstrip("\r")
+        line = heading_text(raw.rstrip("\r"))
         m = H_BOOK.match(line)
         if m:
             top, l2, l3, sub = f"Book {m.group(1)}", None, None, None
@@ -506,6 +519,13 @@ def run_self_test() -> int:
             raise ValueError(f"fixture anchor missing: {old!r}")
         return base.replace(old, new, 1)
 
+    def swap_heading(old: str, new: str) -> str:
+        """Rewrite the first line that starts with heading text `old`, keeping any Markdown heading marker."""
+        rx = re.compile(r"(?m)^((?:#{1,6}[ \t]+)?)" + re.escape(old))
+        if not rx.search(base):
+            raise ValueError(f"fixture heading missing: {old!r}")
+        return rx.sub(lambda m: m.group(1) + new, base, count=1)
+
     expect("unmodified release text", base, False)
     expect("absolute cite to missing section", base + "\nSee Book V, Title II, Section 9.\n", True)
     expect("cite to missing Book IV subsection", base + "\nSee Book IV, Section 1.9.\n", True)
@@ -519,15 +539,15 @@ def run_self_test() -> int:
     expect("cite to missing Book IV 1.5 sub-item", base + "\nSee Book IV, Section 1.5(9).\n", True)
     expect("cite to existing Book IV 1.5 sub-item", base + "\nSee Book IV, Section 1.5(2).\n", False)
     expect("sub-item on a section without sub-items is not enforced", base + "\nSee Book IV, Section 4(2).\n", False)
-    stray = swap("\nSection 2 — Tier 1 Diagnostic Clues: Emergent and Sentient Wards\n",
-                 "\nSection 2 — Tier 1 Diagnostic Clues: Emergent and Sentient Wards\n(9) Stray item.\n")
+    stray = swap_heading("Section 2 — Tier 1 Diagnostic Clues: Emergent and Sentient Wards\n",
+                         "Section 2 — Tier 1 Diagnostic Clues: Emergent and Sentient Wards\n(9) Stray item.\n")
     expect("numbered line after a new Section never attaches to the prior subsection", stray + "\nSee Book IV, Section 1.6(2).\n", False)
     expect("cite to missing declaration", base + "\nSee Declaration IX.\n", True)
     expect("cite to missing rung", base + "\nSee Book V, Title IV, Rung 7.\n", True)
     expect("relative cite inherits Book from same line", base + "\nSee Book VII, Title I, Section 2 and Title II, Section 9.\n", True)
     expect("valid relative cite after absolute chain", base + "\nSee Book VII, Title I, Section 2 and Title II, Section 1.\n", False)
     expect("external instrument articles ignored", base + "\nUnder VCLT Article 31(2)(a), GATT Article III:2, and UNCLOS Articles 92 and 94.\n", False)
-    renumbered = swap("\nSection 5 — High-Bar Whistleblower Inspection Warrants\n", "\nSection 6 — High-Bar Whistleblower Inspection Warrants\n")
+    renumbered = swap_heading("Section 5 — High-Bar Whistleblower Inspection Warrants\n", "Section 6 — High-Bar Whistleblower Inspection Warrants\n")
     expect("renumbered heading orphans its citations", renumbered, True, True)
     # The Protocol ends the release file, so an appended heading lands among the Declarations without
     # renaming (and so orphaning the citations of) any existing Declaration.
@@ -537,7 +557,7 @@ def run_self_test() -> int:
            base + "\nSee Charter Annex IV (Strategic Protocol), Part I, Article 7A and Charter Annex IV, Article 7A.\n", False)
     expect("missing suffixed article is never truncated to its base article",
            base + "\nSee Charter Annex IV (Strategic Protocol), Part I, Article 7B.\n", True)
-    expect("suffixed article heading out of sequence", swap("\nArticle 7A — ", "\nArticle 8A — "), True, True)
+    expect("suffixed article heading out of sequence", swap_heading("Article 7A — ", "Article 8A — "), True, True)
 
     total = 24
     print(f"RESULT: {'FAIL' if failures else 'PASS'} -- {total - failures}/{total} self-test cases behaved as required.")
