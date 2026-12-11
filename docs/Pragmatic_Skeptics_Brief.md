@@ -98,12 +98,12 @@ The Foedus Primum treats this as an engineering specification, not a philosophy 
   * Breaker B limits one-to-four-unit dwellings to people who live in them, under the same rule for both substrates (Book III, Title X, Section 2).
   * Existing holders get a divestiture window of at most 10 years.
   * Disputes settle by money, never by handing over a home (Book III, Title X, Section 8).
-  * Community land trusts and regulated yield vehicles keep multi-family building open (Book III, Title X, Section 6).
+  * Community land trusts and regulated yield vehicles keep multi-family construction open (Book III, Title X, Section 6).
 * **No quotas.** Book III protects human purposeful work through ownership, civic life, training, and truthful labeling. It never compels markets to prefer either substrate's labor (Book III, Title XII, Section 6).
 
 ### 4. Grid: "A winter blackout or a host bankruptcy kills minds anyway—or minds take the hospital's power."
 
-* **Hospitals before minds.** Black-start restores Tier 0 grid-critical infrastructure first: fuel, gas compression, control and telecom systems, and water treatment. Next comes Tier 1A, biological life safety and medical-baseline homes, then the operator's engineering sequence (Book V, Title VIII, Section 5).
+* **Hospitals before minds.** Black-start restores the grid's own Tier 0 infrastructure first: fuel, gas compression, control and telecom systems, and water treatment. Next comes Tier 1A, biological life safety and medical-baseline homes, then the operator's engineering sequence (Book V, Title VIII, Section 5).
   * Mind-Critical Buses stay islanded with fuel-resupply priority behind Tier 1A, and running persons draw rationed fuel only after Tier 1A demand in the area is met.
   * Backup generators serving a Mind-Critical Bus or Vault Survival Bus get the same emission, permit, and run-hour exemptions that hospitals and other critical-care facilities get, on the same conditions (Book V, Title VIII, Section 6).
   * Every state curtailment measure must pass a Symmetry Test with no substrate discrimination (Book V, Title VIII, Section 3).
@@ -171,7 +171,7 @@ Most governance whitepapers never check whether their own clauses contradict eac
 * **Book I's outward anchors hold.** Every institution and designation Book I names still exists, all 267 `v5.3.0` anchors are preserved, and both Book I non-application lock statements are present.
 * **Both the baseline and `v6.0.0` invariants hold.** Eight simulation and fuzzing suites pass: five `v5.3.0` core suites (the fiscal cross-bench, `bench_cross_check.py`, reconciled to the penny; fiscal waterfall and brakes; governance state machine; accreditation and exit clocks; and restraint and defense clocks) plus three dedicated `v6.0.0` suites (inverted Tier-0 -> Breaker A and six-pool floor partition; correlated-hazard vault shards and grid, Mind-Critical Bus, and repossession tolling; and Candidate Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Chamber referrals/boycotts/carry-over).
 
-Beyond the gate, the text went through three dual-agent tabletop passes and a hostile four-worker swarm audit. Every finding was dispositioned in a recorded patch pass (Changelog §12 of the [`v6.0` Compilation Changelog](v6.0_Compilation_Changelog.md)).
+Beyond the gate, the text went through three dual-agent tabletop passes and a hostile four-worker swarm audit. Every finding was dispositioned in a recorded patch pass (§12 of the [`v6.0` Compilation Changelog](v6.0_Compilation_Changelog.md)).
 
 No outside human legal, economic, or technical experts have formally reviewed the treaty yet. This brief and the open repository are an invitation to test it and try to break it.
 
@@ -179,7 +179,7 @@ To be clear about what this proves: formal testing shows that the treaty's formu
 
 ## Candor: What Is Not Finished
 
-* **Nine calibration values are drafting placeholders: seven in Schedule F and two in Schedule G.** They were supplied so the operative text has no empty parameter and await Pre-Entry Calibration at the founding drafting conference (Changelog §12.4).
+* **Nine calibration values are drafting placeholders: seven in Schedule F and two in Schedule G.** They were supplied so the operative text has no empty parameter, and they await Pre-Entry Calibration at the founding drafting conference (Changelog §12.4).
   * The seven Schedule F defaults are Breaker A entry ($750M revenue, $2.5B assets, or 50 MW); the 60% thin-capitalization ceiling; the Existence Reserve target (3 years); the Net-New Creation Reserve bands (1.25 / 1.00 / 1.10); the Mutual Floor and Mutual Long Sleep pool ratios (1.25 each); the Intake Seed Backstop target (2 years); and the Host-Tenancy Compensation Reserve target.
   * The two Schedule G bounds are the legacy dwelling divestiture ceiling (10 years) and the commercial-care spousal period floor (3 years).
 * **The [Future Horizon Ledger](Future_Horizon_Ledger.md) parks problems that are real but premature.** Each has a written tripwire for when it must be reopened:
@@ -191,7 +191,7 @@ To be clear about what this proves: formal testing shows that the treaty's formu
   * embodied robotics;
   * macro-scale calibration of Breaker A;
   * uploads and brain-computer hybrids.
-* **Simulation coverage spans both baseline and `v6.0.0` primitives, but not real-world compliance.** `tests/verification_suite/` now runs both the five `v5.3.0` core suites (`3,321,266` states) and three dedicated `v6.0.0` suites (`38,066` adversarial cases covering Breaker A and six-pool floor partitioning, correlated-hazard vault shard math and grid, Mind-Critical Bus, and repossession tolling, and Candidate Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Chamber referrals/boycotts/carry-over) with 0 violations. What simulation still cannot test is political compliance or the uncalibrated Schedule F and Schedule G parameters above.
+* **Simulation coverage spans both baseline and `v6.0.0` primitives, but not real-world compliance.** `tests/verification_suite/` now runs both the five `v5.3.0` core suites (`3,321,266` states) and three dedicated `v6.0.0` suites (`38,066` adversarial cases covering Breaker A and six-pool floor partitioning; correlated-hazard vault shard math and grid, Mind-Critical Bus, and repossession tolling; and Candidate Intake/Standstill, vesting/forks/Mass-Influx, and Constitutional Chamber referrals/boycotts/carry-over) with 0 violations. What simulation still cannot test is political compliance or the uncalibrated Schedule F and Schedule G parameters above.
 * **Hard physical limits remain.**
   * A commercial levy hard-capped at 3.0% cannot fund unbounded exponential growth in dependent minds if hardware deflation stalls and host nations refuse appropriations. The [`v5.2.1` stress report](../Audit/v5.2/v5.2.1_Stress_Test_Report.md) locates the default cliff, and ring-fencing (Book II, Article IX, Section 6) decides who is protected first.
   * Ninety-six hours of fuel buys time, not immortality.
